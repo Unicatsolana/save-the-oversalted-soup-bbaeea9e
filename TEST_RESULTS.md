@@ -8,12 +8,14 @@ OUTPUT_DIR=/tmp/soup-out2 python3 -P -s main.py
 ```
 
 Result: both runs exit 0 and write byte-identical `entry.txt`
-(sha256 be6ee68d1fc8e25db3f4d210c7c9761ed631693be68f3f9e690e29d7a3c7ad14).
+(sha256 c036416ae6c818d174c5d00bf795c14763197c98ddcc79c55031ca765f15d38c).
+Revised for the smaller-bytes tie-break: 108 words / 608 bytes before,
+91 words / 530 bytes after, same steps, amounts, times and why-line.
 
-- Words: 108 (limit 120)
-- Characters: 606 (gate 1–780), bytes 608 (UTF-8, one em dash)
+- Words: 91 (limit 120)
+- Characters: 528 (gate 1–780), bytes 530 (UTF-8, one em dash)
 - Numbered steps with amounts and times: yes (1 litre, 750ml, 300g,
-  200g, 10 minutes, 250ml, 2 minutes, 1 tablespoon x2, about 15 minutes)
+  200g, 10 minutes, 250ml, 2 minutes, 1 tbsp x2, 15 minutes)
 - Ends with one "Why:" line: yes
 - Brands/links: none
 - Deterministic reruns: yes

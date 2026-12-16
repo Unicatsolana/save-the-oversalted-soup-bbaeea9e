@@ -60,11 +60,14 @@ plain-dilution entries decisively; against another swap-and-dilute entry
 with a taste loop it is a hair-thin coin flip decided by phrasing. This is
 the best candidate the tournament produced, not a guaranteed win.
 
-## Final text (108 words, 606 characters)
+## Final text (91 words, 528 characters, 530 bytes)
 
-Ready in about 15 minutes:
-1. Boil a kettle. Ladle one-third of the soup (about 1 litre) into a jug; chill it for tomorrow's grains—nothing wasted.
-2. Add 750ml hot water, 300g potato in 1cm dice and 200g frozen peas. Simmer 10 minutes, until the potato is tender.
-3. Taste. Still harsh? Swap 250ml soup for 250ml hot water and simmer 2 minutes; repeat once if needed.
-4. Off the heat, stir in 1 tablespoon lemon juice and 1 tablespoon olive oil. Serve with unsalted bread.
-Why: removing salty broth cuts the salt itself; unsalted water and vegetables dilute the rest, while lemon and oil soften its bite.
+Trimmed from 108 words / 606 characters / 608 bytes for the
+smaller-bytes tie-break; same steps, amounts, times and why-line.
+
+Ready in 15 minutes:
+1. Boil kettle. Ladle one-third soup (1 litre) into jug; chill for tomorrow's grains—nothing wasted.
+2. Add 750ml hot water, 300g potato in 1cm dice, 200g frozen peas. Simmer 10 minutes until potato tender.
+3. Taste. Still harsh? Swap 250ml soup for 250ml hot water, simmer 2 minutes; repeat once if needed.
+4. Off heat, stir in 1 tbsp lemon juice, 1 tbsp olive oil. Serve with unsalted bread.
+Why: removing salty broth cuts salt; unsalted water and vegetables dilute rest, while lemon and oil soften bite.
